@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-22T11:05:33Z",
+  "generated_at": "2026-12-23T11:05:35Z",
   "latest": {
     "date": "2026-12-25",
-    "nab": 75100.0,
-    "ihsg": 5186.0,
-    "ret_inception": 1112.5,
-    "ihsg_inception": -16.3,
+    "nab": 75270.0,
+    "ihsg": 5189.0,
+    "ret_inception": 1115.2,
+    "ihsg_inception": -16.2,
     "cagr": 36.7,
     "leverage": 14.3,
-    "asset_value": 7521.0,
-    "ytd_ret": 38.9,
-    "cash_pct": 10.34,
-    "total_stock_pct": 89.66,
+    "asset_value": 7538.0,
+    "ytd_ret": 39.2,
+    "cash_pct": 10.32,
+    "total_stock_pct": 89.69,
     "stocks_count": 8
   },
   "stocks": [
     {
       "ticker": "ADES",
       "sector": "Consumer",
-      "pct": 65.56
+      "pct": 65.72
     },
     {
       "ticker": "BUMI",
       "sector": "Energy",
-      "pct": 7.35
+      "pct": 7.28
     },
     {
       "ticker": "BMRI",
       "sector": "Financial",
-      "pct": 5.86
+      "pct": 5.84
     },
     {
       "ticker": "BRMS",
       "sector": "Mining",
-      "pct": 2.69
+      "pct": 2.64
     },
     {
       "ticker": "AMMN",
       "sector": "Mining",
-      "pct": 3.26
+      "pct": 3.24
     },
     {
       "ticker": "DGWG",
       "sector": "Manufacture",
-      "pct": 3.21
+      "pct": 3.25
     },
     {
       "ticker": "ESSA",
       "sector": "Manufacture",
-      "pct": 1.06
+      "pct": 1.05
     },
     {
       "ticker": "CAMP",
@@ -59,7 +59,7 @@
   "sectors": [
     {
       "sector": "Consumer",
-      "pct": 66.23,
+      "pct": 66.39,
       "stocks": [
         "ADES",
         "CAMP"
@@ -67,14 +67,14 @@
     },
     {
       "sector": "Energy",
-      "pct": 7.35,
+      "pct": 7.28,
       "stocks": [
         "BUMI"
       ]
     },
     {
       "sector": "Mining",
-      "pct": 5.95,
+      "pct": 5.88,
       "stocks": [
         "BRMS",
         "AMMN"
@@ -82,14 +82,14 @@
     },
     {
       "sector": "Financial",
-      "pct": 5.86,
+      "pct": 5.84,
       "stocks": [
         "BMRI"
       ]
     },
     {
       "sector": "Manufacture",
-      "pct": 4.27,
+      "pct": 4.3,
       "stocks": [
         "DGWG",
         "ESSA"
@@ -97,7 +97,7 @@
     },
     {
       "sector": "Cash",
-      "pct": 10.34,
+      "pct": 10.32,
       "stocks": [
         "Cash"
       ]
@@ -8902,14 +8902,14 @@
     ],
     [
       "2026-12-25",
-      75100.0,
-      5186.0,
-      1112.5,
-      -16.3,
+      75270.0,
+      5189.0,
+      1115.2,
+      -16.2,
       36.7,
       14.3,
-      7521.0,
-      38.9,
+      7538.0,
+      39.2,
       -40.0
     ]
   ]
